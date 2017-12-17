@@ -1,1 +1,3 @@
-Welcome to the fakemodel wiki!
+1. [[Factory methods]]
+2. [[Resolvers]]
+3. [[Contributing]]
