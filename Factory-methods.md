@@ -6,7 +6,7 @@ Model factory provide 2 way to create object
 1. make - Create instance of model and fill it by faked attributes
 2. create - Make model and persist it into database
 
-Faked attributes are defined by [Resolvers].
+Faked attributes are defined by [[Resolvers]].
 
 ##### Properties
 
