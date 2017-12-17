@@ -24,7 +24,7 @@ Inject in callable faker generator.
 Based on passed states.
 
 ```php
-'class' => \dmirogin\fakemodel\resolvers\FakerResolver::class,
+'class' => \dmirogin\fakemodel\resolvers\StatesResolver::class,
 'definitions' => [
     \app\models\MyModel::class => [
         'admin' => [
