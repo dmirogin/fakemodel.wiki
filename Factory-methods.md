@@ -11,7 +11,7 @@ Faked attributes are defined by [[Resolvers]].
 ##### Properties
 
 - `states` help resolvers to make models for certain situation.
-- `amount` Amount of models that will be maked. Default is 1.
+- `amount` Amount of models that will be made. Default is 1.
 
 
 
